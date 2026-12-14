@@ -36,6 +36,9 @@
   "states": {
     "idle":         ["idle-follow.svg"],
     "working":      ["typing.apng"],
+    "juggling":     ["typing.apng"],
+    "sweeping":     ["typing.apng"],
+    "carrying":     ["typing.apng"],
     "thinking":     ["thinking.apng"],
     "attention":    ["happy.apng"],
     "notification": ["notification.apng"],
